@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="0e518a7e-2cda-4c6d-9c77-0689b10e9146">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыПодключаемогоОборудования" category="Ref">
+				<xr:TypeId>e2c4f167-c03e-4bb4-8991-da9df37f32ef</xr:TypeId>
+				<xr:ValueId>d8daebff-50c6-423e-a2f1-d9a9f053eff3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыПодключаемогоОборудования" category="Manager">
+				<xr:TypeId>8934a968-c584-417a-9f30-922337d1b5b7</xr:TypeId>
+				<xr:ValueId>3a624fd0-409d-49dd-bccc-8706e95ecf96</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыПодключаемогоОборудования" category="List">
+				<xr:TypeId>5e3127fc-1c8c-41f4-8301-e7395e54344f</xr:TypeId>
+				<xr:ValueId>a77b04d4-b755-4976-86a9-028f8af62fe4</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыПодключаемогоОборудования</Name>
+			<Comment/>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

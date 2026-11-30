@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="d9e74976-dde3-4b64-a530-6a1ee18a7798">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ГорячиеКлавиши" category="Object">
+				<xr:TypeId>8cd0880a-9eb7-4fac-9687-e1ee12861ce9</xr:TypeId>
+				<xr:ValueId>872a8dd2-373d-465a-b3a7-570a0fbd081a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ГорячиеКлавиши" category="Ref">
+				<xr:TypeId>ff1b2ca8-f04d-4b5e-b58c-cbfdea45b58e</xr:TypeId>
+				<xr:ValueId>1a040d5d-482a-40c6-ac15-aa5a748ef369</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ГорячиеКлавиши" category="Selection">
+				<xr:TypeId>c3896793-0b6a-4d70-875b-b26dba56cd21</xr:TypeId>
+				<xr:ValueId>70ada67a-3ca2-4359-ba3b-5ab5cbfa3506</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ГорячиеКлавиши" category="List">
+				<xr:TypeId>0d2be319-b63d-4a3e-8967-b6217afd24cb</xr:TypeId>
+				<xr:ValueId>3f99b6a6-3f18-4c69-92e0-95ee93121c57</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ГорячиеКлавиши" category="Manager">
+				<xr:TypeId>92aefa0b-45d8-4eda-8753-e82ecb9a0266</xr:TypeId>
+				<xr:ValueId>bf1394a6-424a-43ae-aa42-ec754ab5a4d3</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ГорячиеКлавиши</Name>
+			<Comment/>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

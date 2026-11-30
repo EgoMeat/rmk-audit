@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="7253d067-9dc6-4d54-9113-66c79fb7ca00">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВариантыНавигацииВФормахНоменклатуры" category="Ref">
+				<xr:TypeId>60c2a869-7bb4-4c53-b29a-b72ae1eba028</xr:TypeId>
+				<xr:ValueId>c547fc06-c830-4e6f-9138-cec1c4d63a50</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВариантыНавигацииВФормахНоменклатуры" category="Manager">
+				<xr:TypeId>3ab830f4-b118-43f1-b88a-bb9690048f4c</xr:TypeId>
+				<xr:ValueId>fd469955-a1e1-4225-accd-d89f9b758938</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВариантыНавигацииВФормахНоменклатуры" category="List">
+				<xr:TypeId>29beaba3-8e56-4754-9ef9-9720f47c9c41</xr:TypeId>
+				<xr:ValueId>326ad8c7-6d63-4d6a-8fac-f8089e82838c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВариантыНавигацииВФормахНоменклатуры</Name>
+			<Comment/>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="a3f683cf-df53-4f11-9639-39c49f0b8be8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоИерархии</Name>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="db4cadaf-44bc-47c6-add6-5caf7c3f7edd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоВидам</Name>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="36438a0f-3884-48e4-987c-472d3ab884c9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоВидамИСвойствам</Name>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="969027c3-c338-4d3e-82b7-4ba66354383b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоТоварамДругогоКачества</Name>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6f1d9e56-c6a9-4129-9db2-75f4c96c70af">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоСовместноПродаваемымТоварам</Name>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d614787b-f2ab-44f1-99c2-739648d4c045">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоИерархииПоставщика</Name>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="22bdd4b1-de61-4e84-8c5f-0b6cd04ffaac">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоСвойствам</Name>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1432e233-50f0-400e-b5be-dd7b9d5a00f3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоНоменклатуре</Name>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="90e5bd82-cf1f-476d-9bd5-015750ab51ec">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоНоменклатуреПоставщика</Name>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

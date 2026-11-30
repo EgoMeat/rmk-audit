@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="480c6592-5547-46a6-85b2-75942e1fda8b">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыОплатыККТ" category="Ref">
+				<xr:TypeId>bbc2128c-8bb4-4b9f-94a2-2fdce08c8832</xr:TypeId>
+				<xr:ValueId>45509423-fbb7-41a5-84e9-c8f1167caac2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыОплатыККТ" category="Manager">
+				<xr:TypeId>fbb9a35b-e72a-4c97-b9b3-02a7a1545dc6</xr:TypeId>
+				<xr:ValueId>18161f8c-067a-4818-8f52-1ffe986f4e53</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыОплатыККТ" category="List">
+				<xr:TypeId>adf2e4eb-8169-44e8-a7b2-86d0ae86f991</xr:TypeId>
+				<xr:ValueId>d4f13efd-0c67-48d4-8b74-12cd39291845</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыОплатыККТ</Name>
+			<Comment/>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>
